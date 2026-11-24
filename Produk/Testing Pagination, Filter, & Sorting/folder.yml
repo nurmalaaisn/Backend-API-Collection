@@ -1,0 +1,7 @@
+info:
+  name: Testing Pagination, Filter, & Sorting
+  type: folder
+  seq: 6
+
+request:
+  auth: inherit
