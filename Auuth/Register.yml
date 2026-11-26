@@ -6,7 +6,20 @@ info:
 http:
   method: POST
   url: "{{baseUrl}}/api/Auth/register"
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Alian Lance",
+        "email": "lancealian1@gmail.com",
+        "password": "4lianLanc3"
+      }
   auth: inherit
+
+runtime:
+  variables:
+    - name: baseUrl
+      value: http://localhost:5065
 
 settings:
   encodeUrl: true

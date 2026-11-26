@@ -8,6 +8,11 @@ http:
   url: "{{baseUrl}}/api/tags/"
   auth: inherit
 
+runtime:
+  variables:
+    - name: baseUrl
+      value: http://localhost:5065
+
 settings:
   encodeUrl: true
   timeout: 0

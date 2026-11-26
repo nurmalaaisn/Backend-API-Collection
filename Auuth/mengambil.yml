@@ -6,7 +6,14 @@ info:
 http:
   method: GET
   url: "{{baseUrl}}/api/Auth/me"
-  auth: inherit
+  auth:
+    type: bearer
+    token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1laWRlbnRpZmllciI6IjMiLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9uYW1lIjoiRHJha2UgSmFuZSIsImh0dHA6Ly9zY2hlbWFzLnhtbHNvYXAub3JnL3dzLzIwMDUvMDUvaWRlbnRpdHkvY2xhaW1zL2VtYWlsYWRkcmVzcyI6ImphbmVkcjRrZUBnbWFpbC5jb20iLCJodHRwOi8vc2NoZW1hcy5taWNyb3NvZnQuY29tL3dzLzIwMDgvMDYvaWRlbnRpdHkvY2xhaW1zL3JvbGUiOiJVc2VyIiwiZXhwIjoxNzk1NjY1MjIyLCJpc3MiOiJUb2RvQXBpIiwiYXVkIjoiVG9kb0FwaVVzZXJzIn0.NL6nFz1cSI5RtlKRLxBclq0mXULGmymTwkNIrzMQw_M
+
+runtime:
+  variables:
+    - name: baseUrl
+      value: http://localhost:5065
 
 settings:
   encodeUrl: true

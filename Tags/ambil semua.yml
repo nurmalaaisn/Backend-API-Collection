@@ -5,8 +5,17 @@ info:
 
 http:
   method: GET
-  url: ""
-  auth: inherit
+  url: "{{baseUrl}}"
+  auth:
+    type: bearer
+    token: "{{token}}"
+
+runtime:
+  variables:
+    - name: basUrl
+      value: http://localhost:5065
+    - name: baseUrl
+      value: http://localhost:5065
 
 settings:
   encodeUrl: true
