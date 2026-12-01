@@ -1,6 +1,8 @@
 name: Development
 variables:
   - name: baseUrl
-    value: http://localhost:5065
+    value: http://localhost:5243
+    description: ""
   - name: token
     value: ""
+    description: ""

@@ -10,9 +10,9 @@ http:
     type: json
     data: |-
       {
-        "namaProduk": "Kopi Arabika 250gr",
-        "harga": 95000,
-        "stok": 60,
+        "namaProduk": "Lampu Meja LED",
+        "harga": 135000,
+        "stok": 45,
         "gudangId": 4
       }
   auth:

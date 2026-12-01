@@ -5,8 +5,7 @@ info:
 
 http:
   method: GET
-  url: "{{baseUrl}}/api/Produk"
-  auth: inherit
+  url: "{{baseUrl}}/api/Produk/10"
 
 settings:
   encodeUrl: true

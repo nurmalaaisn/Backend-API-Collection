@@ -5,12 +5,12 @@ info:
 
 http:
   method: PUT
-  url: "{{baseUrl}}/api/Kategori/6"
+  url: "{{baseUrl}}/api/Kategori/1"
   body:
     type: json
     data: |-
       {
-        "namaKategori": "Perlengkapan Sekolah"
+        "namaKategori": "Elektronik dan Digital"
       }
   auth:
     type: bearer
